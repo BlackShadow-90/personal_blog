@@ -1,0 +1,16 @@
+{
+  "name": "personal-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A minimal Parcel-powered personal blog scaffold",
+  "license": "MIT",
+  "scripts": {
+    "dev": "parcel src/html/index.html src/html/about.html src/html/sitemap.html src/html/404.html --dist-dir dist",
+    "build": "parcel build src/html/index.html src/html/about.html src/html/sitemap.html src/html/404.html --dist-dir dist --public-url ./",
+    "clean": "rimraf .parcel-cache dist"
+  },
+  "devDependencies": {
+    "parcel": "^2.12.0",
+    "rimraf": "^5.0.0"
+  }
+}
